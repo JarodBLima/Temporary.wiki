@@ -1,8 +1,7 @@
 ### RF01: Exibir rotas no mapa interativo - ESSENCIAL
-* O sistema deve renderizar as rotas de coleta em um mapa interativo, permitindo zoom e navegação clara por bairros.
+O sistema deve renderizar as rotas de coleta em um mapa interativo, permitindo zoom e navegação clara por bairros.
 
-### RF02: Mostrar rota da localização - ESSENCIAL
-* O sistema deve usar da localização do usuário para mostrar a sua rota.
+### RF02: Mostrar rota da localização - ESSENCIALO sistema deve usar da localização do usuário para mostrar a sua rota.
 
 ### RF03: Mostrar outras rotas - ESSENCIAL
 * O sistema deve mostrar outras rotas além da do usuário.
